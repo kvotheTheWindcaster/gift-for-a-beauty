@@ -1,0 +1,109 @@
+/* ==========================================================================
+   Salud y Arte by Guadalupe Resendez — Mobile-Specific Refinements (<= 767px)
+   Ensures single-column stacking, >= 44px tap targets, zero horizontal overflow
+   ========================================================================== */
+
+@media (max-width: 767px) {
+  :root {
+    --header-height: 66px;
+  }
+
+  .site-header__inner {
+    padding-block: var(--space-2);
+  }
+
+  .brand__title {
+    font-size: 1.125rem;
+  }
+
+  .brand__subtitle {
+    font-size: 0.5625rem;
+    letter-spacing: 0.08em;
+  }
+
+  .hero__content-wrap {
+    padding-block: var(--space-7) var(--space-6);
+  }
+
+  .hero__eyebrow {
+    font-size: 0.625rem;
+    letter-spacing: 0.055em;
+    line-height: 1.35;
+    padding: 0.35rem 0.65rem;
+    max-width: 100%;
+  }
+
+  .hero__title {
+    margin-top: var(--space-4);
+    font-size: clamp(2rem, 8.6vw, 2.5rem);
+  }
+
+  .hero__lead {
+    font-size: var(--text-base);
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .hero__media {
+    aspect-ratio: 4 / 3;
+  }
+
+  /* Thumb-friendly horizontal-wrap filter pills (no scroll clipping) */
+  .catalog-tabs {
+    gap: 0.5rem;
+  }
+
+  .catalog-tab {
+    min-height: var(--tap-target);
+    padding: 0.5rem 0.9rem;
+    font-size: var(--text-base-sm);
+  }
+
+  .service-card__summary-btn,
+  .service-card__wa-link,
+  .learning-card__cta {
+    min-height: var(--tap-target);
+  }
+
+  .result-card__badge {
+    top: var(--space-2);
+    padding: 0.22rem 0.5rem;
+    font-size: 0.625rem;
+  }
+
+  .result-card__badge--before {
+    left: var(--space-2);
+  }
+
+  .result-card__badge--after {
+    left: calc(50% + var(--space-2));
+  }
+
+  .result-card__body {
+    padding: var(--space-4);
+  }
+
+  .qa-item__trigger {
+    padding: var(--space-3) var(--space-4);
+    font-size: var(--text-base);
+  }
+
+  .qa-item__content {
+    padding: var(--space-3) var(--space-4) var(--space-4);
+  }
+
+  .location-card__details {
+    padding: var(--space-5);
+  }
+
+  .guide-modal {
+    padding: var(--space-5);
+  }
+}
